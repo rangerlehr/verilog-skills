@@ -1,0 +1,63 @@
+# ---- 仿真与波形产物 ----
+*.vcd
+*.fst
+*.fsdb
+*.wlf
+*.shm
+*.vpd
+*.ghw
+wave.do
+*.wcfg
+
+# ---- 仿真器/综合器工作目录 ----
+xsim.dir/
+.Xil/
+*.jou
+*.log
+*.pb
+*.str
+*.asdb
+work/
+simv
+simv.daidir/
+csrc/
+ucli.key
+verilator_obj/
+obj_dir/
+*.d
+
+# ---- 综合/实现产物 ----
+*.bit
+*.bin
+*.mcs
+*.dcp
+*.edf
+*.edn
+*.ngc
+*.ncd
+*.pcf
+*.twr
+*.twx
+*.rpt
+build/
+impl/
+synth/
+*.xpr
+*.qpf
+*.qsf
+
+# ---- 编辑器与系统 ----
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# ---- 工作区数据（非源码） ----
+.workbuddy/
+
+# ---- Python（脚本目录用） ----
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,39 @@
+// ************************************************************
+// Module name      : module_name
+// Version          : 1.0
+// Abstract         : Description_of_this_module
+// Revision history :
+// ------------------------------------------------------------
+// 1.0              : log_of_modification
+//
+// ************************************************************
+
+// ------------------------------------------------------------
+// Usage notes (delete this block after copying)
+//   1. All English, start at column 0.
+//   2. Line width <= 63 chars. Borders: 60 '*' and 60 '-'.
+//   3. Colons right aligned at column 20, values after.
+//   4. Update Version + Revision history with each change;
+//      never rewrite or delete history lines.
+//   5. Optional fields go between Abstract and Revision,
+//      colons stay aligned. Allowed fields:
+//        Clock    : clk_sys 100MHz, single domain
+//        Reset    : rst_sys_n, async assert, sync release
+//        Latency  : 3 cycles from din_vld to dout_vld
+//        Resource : 120 LUT, 96 FF, 1 BRAM
+// ------------------------------------------------------------
+
+// ************************************************************
+// Module name      : crc16_gen
+// Version          : 1.2
+// Abstract         : CRC-16/CCITT for AXI-Stream payload
+// Clock            : clk_sys 100MHz, single domain
+// Reset            : rst_sys_n, async assert, sync release
+// Latency          : 3 cycles from din_vld to crc_vld
+// Revision history :
+// ------------------------------------------------------------
+// 1.0              : initial release
+// 1.1              : add init port for online re-init
+// 1.2              : fix reset polarity of crc_vld
+//
+// ************************************************************
